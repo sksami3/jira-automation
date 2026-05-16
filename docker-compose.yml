@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  etl:
+    build: .
+    command: python main.py
+    env_file: .env
+    volumes:
+      - ./:/app
+    restart: "no"
+
+  dashboard:
+    build: .
+    command: python -m dashboard.app
+    env_file: .env
+    volumes:
+      - ./:/app
+    ports:
+      - "8050:8050"
+    restart: unless-stopped

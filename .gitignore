@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.pyc
+jira.db
+
+# Virtual environment
+venv/
+
+# Reports output (generated PDFs)
+reports/output/
+
+# Docker
+*.tar
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+

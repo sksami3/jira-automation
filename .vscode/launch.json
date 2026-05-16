@@ -1,0 +1,54 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🚀 Run ETL (main.py)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            }
+        },
+        {
+            "name": "🔍 Debug Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            }
+        },
+        {
+            "version": "0.2.0",
+            "configurations": [
+                {
+                    "name": "🚀 Run ETL (main.py)",
+                    "type": "python",
+                    "request": "launch",
+                    "program": "${workspaceFolder}/main.py",
+                    "console": "integratedTerminal",
+                    "justMyCode": true,
+                    "env": {
+                        "PYTHONPATH": "${workspaceFolder}"
+                    }
+                },
+                {
+                    "name": "📊 Run Dashboard (app.py)",
+                    "type": "python",
+                    "request": "launch",
+                    "program": "${workspaceFolder}/dashboard/app.py",
+                    "console": "integratedTerminal",
+                    "justMyCode": true,
+                    "env": {
+                        "PYTHONPATH": "${workspaceFolder}"
+                    }
+                }
+            ]
+        }
+    ]
+}
